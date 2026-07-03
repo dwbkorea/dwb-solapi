@@ -1,0 +1,7 @@
+{
+    "name": "dwb/dwb-solapi",
+    "description": "DWB Notification Platform",
+    "type": "wordpress-plugin",
+    "require": {
+    }
+}
