@@ -1,0 +1,10 @@
+vendor/
+node_modules/
+
+logs/*.log
+
+.DS_Store
+
+.idea
+
+.vscode
